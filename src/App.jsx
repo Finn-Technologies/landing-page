@@ -260,7 +260,7 @@ function App() {
   const theme = isCountdownView || prefersDark ? 'dark' : 'light'
 
   useLayoutEffect(() => {
-    if (pathname === '/privacy') window.history.replaceState({}, '', '/')
+    if (pathname === '/privacy' || pathname === '/terms') window.history.replaceState({}, '', '/')
     window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
     document.title = pageTitles[canonical] ?? pageTitles['/']
     const meta = document.querySelector('meta[name="description"]')
